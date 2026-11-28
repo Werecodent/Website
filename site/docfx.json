@@ -1,0 +1,66 @@
+{
+    "$schema": "https://raw.githubusercontent.com/dotnet/docfx/main/schemas/docfx.schema.json",
+    "metadata": [
+        {
+            "src": [
+                {
+                    "src": "../src",
+                    "files": [
+                        "**/*.csproj"
+                    ],
+                    "exclude": [
+                        "Build/*.csproj"
+                    ]
+                }
+            ],
+            "output": "../artifacts/api",
+            "noRestore": true,
+            "namespaceLayout": "flattened",
+            "memberLayout": "separatePages"
+        }
+    ],
+    "build": {
+        "content": [
+            {
+                "files": [
+                    "**/*.{md,yml}"
+                ]
+            },
+            {
+                "src": "../artifacts",
+                "files": [
+                    "api/**"
+                ]
+            }
+        ],
+        "resource": [
+            {
+                "files": [
+                    "images/**"
+                ]
+            }
+        ],
+        "output": "../artifacts/site",
+        "template": [
+            "default",
+            "modern",
+            "template"
+        ],
+        "globalMetadata": {
+            "_appName": "Werecodent Website",
+            "_appTitle": "Werecodent Website",
+            "_appLogoPath": "images/WerecodentLogo.svg",
+            "_appFaviconPath": "images/WerecodentLogo.svg",
+            "_enableSearch": true,
+            "_disableContribution": true,
+            "pdf": false
+        },
+        "sitemap": {
+            "baseUrl": "https://werecodent.github.io/Website",
+            "changefreq": "monthly"
+        },
+        "xref": [
+            "https://learn.microsoft.com/en-us/dotnet/.xrefmap.json"
+        ]
+    }
+}
