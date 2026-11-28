@@ -1,14 +1,13 @@
 {
     "omnisharp.enableEditorConfigSupport": true,
     "dotnet.formatting.organizeImportsOnFormat": true,
-    "dotnet.testWindow.enableTestExplorerDiff": false,
     "dotnet.unitTests.runSettingsPath": "./tests/TestSettings.runsettings",
     "dotnet.defaultSolution": "Website.slnx",
     "git.enableSmartCommit": true,
     "git.enableCommitSigning": true,
     "editor.formatOnSave": true,
     "editor.codeActionsOnSave": {
-        "source.organizeImports": "explicit"
+        "source.organizeImports": "always"
     },
     "editor.rulers": [
         120
@@ -22,14 +21,19 @@
     "[min]": {
         "editor.formatOnSave": false
     },
+    "json.schemaDownload.trustedDomains": {
+        "https://raw.githubusercontent.com/dotnet/docfx/main/schemas/docfx.schema.json": true
+    },
     "cSpell.words": [
         "Analyser",
         "ASPNETCORE",
         "Blazor",
         "buildtransitive",
         "Bunit",
+        "changefreq",
         "contentfiles",
         "cooldown",
+        "docfx",
         "globaltool",
         "importmap",
         "LASTEXITCODE",
@@ -43,17 +47,19 @@
         "runsettings",
         "targetdir",
         "testsettings",
+        "Werebunny",
         "Werecodent",
         "Xunit"
     ],
     "cSpell.ignorePaths": [
         "**/usr/local/share/dotnet",
         "**/var/folders/",
-        ".gitignore",
-        ".editorconfig",
         ".vscode/",
-        "nuget.config",
         "artifacts/",
+        "site/template/",
+        ".editorconfig",
+        ".gitignore",
+        "nuget.config",
         "*.min.*",
         "*.css"
     ],

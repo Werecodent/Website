@@ -1,7 +1,7 @@
 using static Bullseye.Targets;
 using static SimpleExec.Command;
 
-namespace Build;
+namespace Werecodent.Website.Build;
 
 /// <summary>Manages build behavior for the solution.</summary>
 /// <remarks>Do not add this project to the solution file.</remarks>
@@ -12,6 +12,9 @@ internal static class Program
         Directory.GetCurrentDirectory(),
         "artifacts"
     );
+
+    /// <summary>Base directory for build tools.</summary>
+    private static readonly string _ToolsDir = Path.Combine(_ArtifactDir, "tools");
 
     /// <summary>Console application entry point.</summary>
     /// <param name="args">Command-line arguments.</param>
@@ -24,10 +27,14 @@ internal static class Program
         Target("test", dependsOn: ["compile"], forEach: configurations, TestAsync);
         Target("coverage", dependsOn: ["compile"], CoverageAsync);
         Target("publish", dependsOn: ["compile"], PublishAsync);
+        Target("debugCrash", dependsOn: ["compile"], DebugCrashAsync);
+        Target("buildSite", dependsOn: ["restore"], BuildSiteAsync);
+        Target("serveSite", dependsOn: ["buildSite"], ServeSiteAsync);
         return RunTargetsAndExitAsync(args);
     }
 
     /// <summary>Downloads all packages for the solution.</summary>
+    /// <returns>A <see cref="Task"/> that represents the asynchronous operation.</returns>
     private static async Task RestoreAsync()
     {
         await RunAsync("dotnet", "tool update -g csharpier").ConfigureAwait(false);
@@ -36,6 +43,7 @@ internal static class Program
 
     /// <summary>Builds the solution.</summary>
     /// <param name="configuration">Build configuration to use.</param>
+    /// <returns>A <see cref="Task"/> that represents the asynchronous operation.</returns>
     private static Task CompileAsync(string configuration)
     {
         return RunAsync("dotnet", $"build --no-restore --configuration {configuration}");
@@ -43,18 +51,58 @@ internal static class Program
 
     /// <summary>Tests the solution.</summary>
     /// <param name="configuration">Build configuration to use.</param>
+    /// <returns>A <see cref="Task"/> that represents the asynchronous operation.</returns>
     private static Task TestAsync(string configuration)
     {
         return RunAsync("dotnet", $"test --no-restore --no-build --configuration {configuration}");
     }
 
+    /// <summary>Tests the solution with file logging.</summary>
+    /// <remarks>For debugging test harness crashes.</remarks>
+    /// <returns>A <see cref="Task"/> that represents the asynchronous operation.</returns>
+    private static Task DebugCrashAsync()
+    {
+        string logDir = Path.Combine(_ArtifactDir, "logs");
+        EnsureEmpty(logDir);
+
+        string logFile = Path.Combine(logDir, "test.txt");
+        string testArgs = $"test --no-restore --no-build --diag:{logFile} ";
+
+        return RunAsync("dotnet", testArgs + "--configuration Debug");
+    }
+
+    /// <summary>Builds the documentation and site.</summary>
+    /// <returns>A <see cref="Task"/> that represents the asynchronous operation.</returns>
+    private static async Task BuildSiteAsync()
+    {
+        string siteDir = Path.Combine(_ArtifactDir, "site");
+        string apiDir = Path.Combine(_ArtifactDir, "api");
+        EnsureEmpty(siteDir);
+        EnsureEmpty(apiDir);
+
+        await RunAsync("dotnet", $"tool update docfx --tool-path {_ToolsDir}")
+            .ConfigureAwait(false);
+
+        await RunAsync($"{_ToolsDir}/docfx", "metadata site/docfx.json").ConfigureAwait(false);
+        await RunAsync($"{_ToolsDir}/docfx", "build site/docfx.json").ConfigureAwait(false);
+    }
+
+    /// <summary>Builds the documentation and site.</summary>
+    /// <returns>A <see cref="Task"/> that represents the asynchronous operation.</returns>
+    private static Task ServeSiteAsync()
+    {
+        string siteDir = Path.Combine(_ArtifactDir, "site");
+
+        return RunAsync($"{_ToolsDir}/docfx", $"serve {siteDir}");
+    }
+
     /// <summary>Tests and analyzes test code coverage.</summary>
+    /// <returns>A <see cref="Task"/> that represents the asynchronous operation.</returns>
     private static async Task CoverageAsync()
     {
         const string prefix = "coverage";
         const string postfix = ".cobertura.xml";
 
-        string toolsDir = Path.Combine(_ArtifactDir, "tools");
         string coverageDir = Path.Combine(_ArtifactDir, "coverage");
         string testDir = Path.Combine(coverageDir, "testResults");
         string reportDir = Path.Combine(coverageDir, "report");
@@ -90,17 +138,18 @@ internal static class Program
 
         await RunAsync(
                 "dotnet",
-                $"tool update dotnet-reportgenerator-globaltool --tool-path {toolsDir}"
+                $"tool update dotnet-reportgenerator-globaltool --tool-path {_ToolsDir}"
             )
             .ConfigureAwait(false);
         await RunAsync(
-                $"{toolsDir}/reportgenerator",
+                $"{_ToolsDir}/reportgenerator",
                 $"-reports:{coverageDir}/*.xml -targetdir:{reportDir}"
             )
             .ConfigureAwait(false);
     }
 
     /// <summary>Prepares the solution for display.</summary>
+    /// <returns>A <see cref="Task"/> that represents the asynchronous operation.</returns>
     private static Task PublishAsync()
     {
         string websiteDir = Path.Combine(_ArtifactDir, "website");
