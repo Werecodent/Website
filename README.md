@@ -1,4 +1,4 @@
-# <img src="images/Werecodent.svg" height=24px title="Logo" alt="" /> Werecodent Website
+# <img src="images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> Werecodent Website
 
 [![[Website]](https://img.shields.io/badge/Werecodent-blue.svg)](https://www.werecodent.com)
 [![[Build]](https://github.com/Werecodent/Website/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/Website/actions/workflows/integration.yml)
