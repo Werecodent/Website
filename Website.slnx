@@ -1,8 +1,8 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/Site/Site.csproj" />
+    <Project Path="src/Site/Werecodent.Website.Site.csproj" />
   </Folder>
   <Folder Name="/tests/">
-    <Project Path="tests/Site.Tests/Site.Tests.csproj" />
+    <Project Path="tests/Site.Tests/Werecodent.Website.Site.Tests.csproj" />
   </Folder>
 </Solution>

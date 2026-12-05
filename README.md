@@ -1,9 +1,10 @@
-# <img src="site/images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> Werecodent Website
+# <img src="docs/images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> Werecodent Website
 
-[![[Website]](https://img.shields.io/badge/Werecodent-blue.svg)](https://www.werecodent.com)
+[![[Website]](https://img.shields.io/website?url=https%3A%2F%2Fwww.werecodent.com&logo=cloudflareworkers&label=website)](https://www.werecodent.com)
+[![[Documentation]](https://img.shields.io/website?url=https%3A%2F%2Fwerecodent.github.io%2FWebsite&logo=githubactions&label=documentation)](https://werecodent.github.io/Website)
 [![[Build]](https://github.com/Werecodent/Website/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/Website/actions/workflows/integration.yml)
-[![[CodeCov Coverage]](https://codecov.io/gh/Werecodent/Website/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/Website/branch/main)
-[![[GitHub Sponsors]](https://img.shields.io/github/sponsors/Werecodent?logo=githubsponsors)](https://github.com/sponsors/Werecodent)
+[![[Coverage]](https://codecov.io/gh/Werecodent/Website/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/Website/branch/main)
+[![[Sponsors]](https://img.shields.io/github/sponsors/Werecodent?logo=githubsponsors)](https://github.com/sponsors/Werecodent)
 
 The C# Blazor website for the organization.
 
@@ -11,7 +12,7 @@ The C# Blazor website for the organization.
 
 Visit the [documentation site](https://werecodent.github.io/Website/) for more information.
 
-A local site can be built from the source code using the terminal command "./build/run.sh serveSite".
+A local site can be built from the source code using the terminal command "./build/run.sh serveDocs".
 
 ## Sponsors
 

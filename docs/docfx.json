@@ -40,7 +40,7 @@
                 ]
             }
         ],
-        "output": "../artifacts/site",
+        "output": "../artifacts/docs",
         "template": [
             "default",
             "modern",
