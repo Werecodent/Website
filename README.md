@@ -1,4 +1,4 @@
-# <img src="docs/images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> Werecodent Website
+# <img src="docs/images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> Websiterminal
 
 [![[Website]](https://img.shields.io/website?url=https%3A%2F%2Fwww.werecodent.com&logo=cloudflareworkers&label=website)](https://www.werecodent.com)
 [![[Documentation]](https://img.shields.io/website?url=https%3A%2F%2Fwerecodent.github.io%2FWebsite&logo=githubactions&label=documentation)](https://werecodent.github.io/Website)
