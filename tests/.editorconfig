@@ -23,4 +23,5 @@ dotnet_diagnostic.CA1707.severity = None
 dotnet_diagnostic.MA0048.severity = None
 
 # False positive when calling tester methods.
+dotnet_diagnostic.CA1515.severity = None
 dotnet_diagnostic.S2699.severity = None
