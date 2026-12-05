@@ -1,9 +1,10 @@
-# <img src="site/images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> Werecodent Website
+# <img src="docs/images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> Websiterminal
 
-[![[Website]](https://img.shields.io/badge/Werecodent-blue.svg)](https://www.werecodent.com)
-[![[Build]](https://github.com/Werecodent/Website/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/Website/actions/workflows/integration.yml)
-[![[CodeCov Coverage]](https://codecov.io/gh/Werecodent/Website/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/Website/branch/main)
-[![[GitHub Sponsors]](https://img.shields.io/github/sponsors/Werecodent?logo=githubsponsors)](https://github.com/sponsors/Werecodent)
+[![[Website]](https://img.shields.io/website?url=https%3A%2F%2Fwww.werecodent.com&logo=cloudflareworkers)](https://www.werecodent.com)
+[![[Documentation]](https://img.shields.io/website?url=https%3A%2F%2Fwerecodent.github.io%2FWebsiterminal&logo=githubactions&label=documentation)](https://werecodent.github.io/Websiterminal)
+[![[Build]](https://github.com/Werecodent/Websiterminal/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/Websiterminal/actions/workflows/integration.yml)
+[![[Coverage]](https://codecov.io/gh/Werecodent/Websiterminal/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/Websiterminal/branch/main)
+[![[Sponsors]](https://img.shields.io/github/sponsors/Werecodent?logo=githubsponsors)](https://github.com/sponsors/Werecodent)
 
 The C# Blazor website for the organization.
 
@@ -11,7 +12,7 @@ The C# Blazor website for the organization.
 
 Visit the [documentation site](https://werecodent.github.io/Website/) for more information.
 
-A local site can be built from the source code using the terminal command "./build/run.sh serveSite".
+A local site can be built from the source code using the terminal command "./build/run.sh serveDocs".
 
 ## Sponsors
 
@@ -30,11 +31,12 @@ View the [license](LICENSE.txt) file for more details.
 
 ## Acknowledgments
 
-* [CreateAndFake](https://github.com/CreateAndFake/CreateAndFake): For testing behavior.
+* [CreateAndFake](https://github.com/Werecodent/CreateAndFake): For testing behavior.
 * [xUnit](https://github.com/xunit/xunit) + [bUnit](https://bunit.dev): For running tests.
 * [Coverlet](https://github.com/tonerdo/coverlet) + [ReportGenerator](https://danielpalme.github.io/ReportGenerator) + [CodeCov](https://codecov.io): For test coverage.
 * [Bullseye](https://github.com/adamralph/bullseye) + [SimpleExec](https://github.com/adamralph/simple-exec) + [MinVer](https://github.com/adamralph/minver): For project building.
 * [AsyncFixer](https://github.com/semihokur/AsyncFixer) + [MissingAwaitWarning](https://github.com/ykoksen/unused-task-warning) + [Meziantou.Analyzer](https://github.com/meziantou/Meziantou.Analyzer) + [Sonar](https://github.com/SonarSource/sonar-dotnet): For code analyzers.
+* [Cloudflare](https://www.cloudflare.com) + [Cloudflare Workers](https://www.cloudflare.com/products/workers): For deploying and hosting the site.
 * [DocFX](https://github.com/dotnet/docfx): For building the documentation site.
 * [CSharpier](https://github.com/belav/csharpier): For formatting code.
 * [GitHub](https://github.com): For hosting code.

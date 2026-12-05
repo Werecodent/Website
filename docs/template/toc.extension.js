@@ -11,10 +11,10 @@ exports.preTransform = function (model) {
      */
     function simplifyTocNamespaces(item) {
         if (item.name) {
-            if (item.name == "Werecodent.Website") {
-                item.name = "Website";
+            if (item.name == "Werecodent.Websiterminal") {
+                item.name = "Websiterminal";
             } else {
-                item.name = item.name.replace("Werecodent.Website.", '');
+                item.name = item.name.replace("Werecodent.Websiterminal.", '');
             }
         }
 

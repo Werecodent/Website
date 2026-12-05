@@ -2,7 +2,7 @@
     "omnisharp.enableEditorConfigSupport": true,
     "dotnet.formatting.organizeImportsOnFormat": true,
     "dotnet.unitTests.runSettingsPath": "./tests/TestSettings.runsettings",
-    "dotnet.defaultSolution": "Website.slnx",
+    "dotnet.defaultSolution": "Websiterminal.slnx",
     "git.enableSmartCommit": true,
     "git.enableCommitSigning": true,
     "editor.formatOnSave": true,
@@ -15,7 +15,10 @@
     "files.associations": {
         "*.min.*": "min"
     },
-    "[csharp][xml]": {
+    "[csharp]": {
+        "editor.defaultFormatter": "csharpier.csharpier-vscode"
+    },
+    "[xml]": {
         "editor.defaultFormatter": "csharpier.csharpier-vscode"
     },
     "[min]": {
@@ -47,6 +50,7 @@
         "runsettings",
         "targetdir",
         "testsettings",
+        "Websiterminal",
         "Werebunny",
         "Werecodent",
         "Xunit"
@@ -56,7 +60,7 @@
         "**/var/folders/",
         ".vscode/",
         "artifacts/",
-        "site/template/",
+        "docs/template/",
         ".editorconfig",
         ".gitignore",
         "nuget.config",
