@@ -5,14 +5,14 @@ namespace Werecodent.Websiterminal.Site.Tests.Pages;
 public class CounterTests : BunitContext
 {
     [Fact]
-    public void CounterStartsAtZero()
+    public void IncrementCount_CounterStartsAtZero()
     {
         IRenderedComponent<Counter> cut = Render<Counter>();
         cut.Find("p").MarkupMatches("<p>Count == 0</p>");
     }
 
     [Fact]
-    public void ClickingButtonIncrementsCounter()
+    public void IncrementCount_ClickingButtonIncrementsCounter()
     {
         IRenderedComponent<Counter> cut = Render<Counter>();
         cut.Find("button").Click();
