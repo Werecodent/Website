@@ -1,9 +1,9 @@
 # <img src="docs/images/WerecodentLogo.svg" height=24px title="Logo" alt="" /> Websiterminal
 
-[![[Website]](https://img.shields.io/website?url=https%3A%2F%2Fwww.werecodent.com&logo=cloudflareworkers&label=website)](https://www.werecodent.com)
-[![[Documentation]](https://img.shields.io/website?url=https%3A%2F%2Fwerecodent.github.io%2FWebsite&logo=githubactions&label=documentation)](https://werecodent.github.io/Website)
-[![[Build]](https://github.com/Werecodent/Website/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/Website/actions/workflows/integration.yml)
-[![[Coverage]](https://codecov.io/gh/Werecodent/Website/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/Website/branch/main)
+[![[Website]](https://img.shields.io/website?url=https%3A%2F%2Fwww.werecodent.com&logo=cloudflareworkers)](https://www.werecodent.com)
+[![[Documentation]](https://img.shields.io/website?url=https%3A%2F%2Fwerecodent.github.io%2FWebsiterminal&logo=githubactions&label=documentation)](https://werecodent.github.io/Websiterminal)
+[![[Build]](https://github.com/Werecodent/Websiterminal/actions/workflows/integration.yml/badge.svg?branch=main)](https://github.com/Werecodent/Websiterminal/actions/workflows/integration.yml)
+[![[Coverage]](https://codecov.io/gh/Werecodent/Websiterminal/branch/main/graph/badge.svg)](https://codecov.io/gh/Werecodent/Websiterminal/branch/main)
 [![[Sponsors]](https://img.shields.io/github/sponsors/Werecodent?logo=githubsponsors)](https://github.com/sponsors/Werecodent)
 
 The C# Blazor website for the organization.

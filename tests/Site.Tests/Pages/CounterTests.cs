@@ -1,4 +1,5 @@
 using Werecodent.Websiterminal.Site.Pages;
+using Xunit;
 
 namespace Werecodent.Websiterminal.Site.Tests.Pages;
 

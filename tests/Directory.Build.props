@@ -39,18 +39,37 @@
 
   <!-- Test project requirements. -->
   <ItemGroup>
-    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.1" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
     <Service Include="{82a7f48d-3b50-4b1e-b82e-3ada8210c358}" />
+  </ItemGroup>
+
+  <!-- Packages. -->
+  <ItemGroup>
+    <PackageReference Include="Werecodent.CreateAndFake.xUnit.v3" Version="2.0.2" />
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2" PrivateAssets="All" />
+
+    <Using Include="Werecodent.CreateAndFake" />
+    <Using Include="Werecodent.CreateAndFake.Faking" />
+    <Using Include="Werecodent.CreateAndFake.Fluent" />
+    <Using Include="Werecodent.CreateAndFake.xUnit.v3" />
   </ItemGroup>
 
   <!-- Analyzers. -->
   <ItemGroup Condition="'$(Configuration)' == 'Debug'">
     <PackageReference Include="AsyncFixer" Version="2.1.0" PrivateAssets="All" />
     <PackageReference Include="Lindhart.Analyser.MissingAwaitWarning" Version="3.2.0" PrivateAssets="All" />
-    <PackageReference Include="Meziantou.Analyzer" Version="3.0.324" PrivateAssets="All" />
-    <PackageReference Include="Microsoft.CodeAnalysis" Version="5.9.0" PrivateAssets="All" />
+    <PackageReference Include="Meziantou.Analyzer" Version="3.0.344" PrivateAssets="All" />
+    <PackageReference Include="Microsoft.CodeAnalysis" Version="5.12.0" PrivateAssets="All" />
     <PackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" version="18.12.1" PrivateAssets="All" />
     <PackageReference Include="Roslynator.Analyzers" Version="5.0.1" PrivateAssets="All" />
-    <PackageReference Include="SonarAnalyzer.CSharp" Version="10.35.0.4138" PrivateAssets="All" />
+    <PackageReference Include="SonarAnalyzer.CSharp" Version="10.38.0.16364" PrivateAssets="All" />
+  </ItemGroup>
+
+  <!-- Attributes. -->
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleTo">
+      <_Parameter1>Werecodent.CreateAndFake.FakerTypes</_Parameter1>
+    </AssemblyAttribute>
   </ItemGroup>
 </Project>
