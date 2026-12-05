@@ -2,7 +2,7 @@ using System.Diagnostics.CodeAnalysis;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 
-namespace Werecodent.Website.Site;
+namespace Werecodent.Websiterminal.Site;
 
 /// <summary>Contains the assembly's entrypoint.</summary>
 [ExcludeFromCodeCoverage]

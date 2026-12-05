@@ -8,7 +8,7 @@ export default {
         },
         {
             icon: 'github',
-            href: 'https://github.com/Werecodent/Website',
+            href: 'https://github.com/Werecodent/Websiterminal',
             title: 'GitHub'
         }
     ]

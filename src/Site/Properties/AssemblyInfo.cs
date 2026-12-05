@@ -1,3 +1,3 @@
 using System.Runtime.CompilerServices;
 
-[assembly: InternalsVisibleTo("Site.Tests")]
+[assembly: InternalsVisibleTo("Werecodent.Websiterminal.Site.Tests")]

@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\Site\Werecodent.Website.Site.csproj" />
+    <ProjectReference Include="..\..\src\Site\Werecodent.Websiterminal.Site.csproj" />
   </ItemGroup>
 
   <ItemGroup>

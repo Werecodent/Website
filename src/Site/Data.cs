@@ -1,4 +1,4 @@
-namespace Werecodent.Website.Site;
+namespace Werecodent.Websiterminal.Site;
 
 #pragma warning disable
 

@@ -47,8 +47,8 @@
             "template"
         ],
         "globalMetadata": {
-            "_appName": "Werecodent Website",
-            "_appTitle": "Werecodent Website",
+            "_appName": "Websiterminal",
+            "_appTitle": "Websiterminal",
             "_appLogoPath": "images/WerecodentLogo.svg",
             "_appFaviconPath": "images/WerecodentLogo.svg",
             "_enableSearch": true,
@@ -56,7 +56,7 @@
             "pdf": false
         },
         "sitemap": {
-            "baseUrl": "https://werecodent.github.io/Website",
+            "baseUrl": "https://werecodent.github.io/Websiterminal",
             "changefreq": "monthly"
         },
         "xref": [

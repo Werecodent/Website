@@ -2,7 +2,7 @@
     "omnisharp.enableEditorConfigSupport": true,
     "dotnet.formatting.organizeImportsOnFormat": true,
     "dotnet.unitTests.runSettingsPath": "./tests/TestSettings.runsettings",
-    "dotnet.defaultSolution": "Website.slnx",
+    "dotnet.defaultSolution": "Websiterminal.slnx",
     "git.enableSmartCommit": true,
     "git.enableCommitSigning": true,
     "editor.formatOnSave": true,
@@ -50,6 +50,7 @@
         "runsettings",
         "targetdir",
         "testsettings",
+        "Websiterminal",
         "Werebunny",
         "Werecodent",
         "Xunit"

@@ -1,9 +1,16 @@
 {
     "name": "site",
-    "compatibility_date": "2026-08-04",
+    "compatibility_date": "2026-12-04",
     "assets": {
         "directory": "./artifacts/website/wwwroot",
         "not_found_handling": "single-page-application"
     },
-    "preview_urls": true
+    "vars": {
+        "ENVIRONMENT": "production"
+    },
+    "previews": {
+        "vars": {
+            "ENVIRONMENT": "preview"
+        }
+    }
 }
